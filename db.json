@@ -1,0 +1,151 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "class": "10th Grade",
+      "rollNumber": "101",
+      "age": 15
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "class": "12th Grade",
+      "rollNumber": "204",
+      "age": 17
+    },
+    {
+      "id": "3",
+      "name": "Charlie Davis",
+      "class": "11th Grade",
+      "rollNumber": "112",
+      "age": 16
+    },
+    {
+      "id": "4",
+      "name": "David Miller",
+      "class": "9th Grade",
+      "rollNumber": "089",
+      "age": 14
+    },
+    {
+      "id": "5",
+      "name": "Emma Wilson",
+      "class": "10th Grade",
+      "rollNumber": "109",
+      "age": 15
+    },
+    {
+      "id": "6",
+      "name": "Frank Thomas",
+      "class": "11th Grade",
+      "rollNumber": "118",
+      "age": 16
+    },
+    {
+      "id": "7",
+      "name": "Grace Lee",
+      "class": "12th Grade",
+      "rollNumber": "210",
+      "age": 17
+    },
+    {
+      "id": "8",
+      "name": "Henry Brown",
+      "class": "9th Grade",
+      "rollNumber": "092",
+      "age": 14
+    },
+    {
+      "id": "9",
+      "name": "Isabella Clark",
+      "class": "10th Grade",
+      "rollNumber": "115",
+      "age": 15
+    },
+    {
+      "id": "10",
+      "name": "Jack Anderson",
+      "class": "11th Grade",
+      "rollNumber": "121",
+      "age": 16
+    },
+    {
+      "id": "11",
+      "name": "Kavya Patel",
+      "class": "12th Grade",
+      "rollNumber": "225",
+      "age": 17
+    },
+    {
+      "id": "12",
+      "name": "Liam Walker",
+      "class": "9th Grade",
+      "rollNumber": "095",
+      "age": 14
+    },
+    {
+      "id": "13",
+      "name": "Mia Thompson",
+      "class": "10th Grade",
+      "rollNumber": "120",
+      "age": 15
+    },
+    {
+      "id": "14",
+      "name": "Noah Harris",
+      "class": "11th Grade",
+      "rollNumber": "130",
+      "age": 16
+    },
+    {
+      "id": "15",
+      "name": "Olivia Martin",
+      "class": "12th Grade",
+      "rollNumber": "235",
+      "age": 17
+    },
+    {
+      "id": "16",
+      "name": "Pranav Shah",
+      "class": "10th Grade",
+      "rollNumber": "126",
+      "age": 15
+    },
+    {
+      "id": "17",
+      "name": "Riya Mehta",
+      "class": "9th Grade",
+      "rollNumber": "099",
+      "age": 14
+    },
+    {
+      "id": "18",
+      "name": "Samuel Young",
+      "class": "11th Grade",
+      "rollNumber": "135",
+      "age": 16
+    },
+    {
+      "id": "19",
+      "name": "Tanya Verma",
+      "class": "12th Grade",
+      "rollNumber": "240",
+      "age": 17
+    },
+    {
+      "id": "20",
+      "name": "William Scott",
+      "class": "10th Grade",
+      "rollNumber": "130",
+      "age": 15
+    },
+    {
+      "id": "5fbe",
+      "name": "Add your name in the body",
+      "title": "react api",
+      "body": "loll",
+      "userid": "100"
+    }
+  ]
+}
